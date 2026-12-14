@@ -30,7 +30,7 @@
         "autoprefixer": "^10.5.0",
         "babel-jest": "^30.3.0",
         "browserslist": "^4.29.3",
-        "cssnano": "^7.1.7",
+        "cssnano": "^10.1.1",
         "eslint": "^9.39.2",
         "eslint-config-prettier": "^10.1.8",
         "eslint-import-resolver-typescript": "^4.4.4",
